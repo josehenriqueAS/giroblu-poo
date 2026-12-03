@@ -88,6 +88,4 @@ docs/            diagrama de classes, plano de testes e apresentação
 
 ## Equipe
 
-- **José Henrique Almeida da Silva:** modelagem (diagrama de classes UML e decisões de modelagem)
-- **Gabriella Maurea Bento:** desenvolvimento
-- **Valentina Kricinski Kuelkamp:** desenvolvimento
+Projeto desenvolvido em equipe por José Henrique Almeida da Silva, Gabriella Maurea Bento e Valentina Kricinski Kuelkamp.
