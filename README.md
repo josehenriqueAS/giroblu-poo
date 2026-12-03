@@ -2,6 +2,20 @@
 
 Sistema desktop para gerenciar uma rede de veículos compartilhados: estações, bicicletas mecânicas e elétricas, patinetes elétricos, usuários com planos de cobrança, carteira de créditos, viagens, extrato e faturamento. Foi o trabalho final de Programação Orientada a Objetos (FURB, 2026/2), feito em equipe.
 
+## Telas
+
+**Veículos disponíveis numa estação**, com o tipo de cada um e a bateria dos elétricos:
+
+![Aba Frota: veículos disponíveis](docs/img/frota.png)
+
+**Extrato do usuário**, com recargas e viagens em ordem e o saldo linha a linha:
+
+![Aba Consultas: extrato](docs/img/extrato.png)
+
+**Faturamento do período**, separado por tipo de veículo:
+
+![Aba Consultas: faturamento](docs/img/faturamento.png)
+
 ## Funcionalidades
 
 - Cadastro de estações (com limite de vagas), veículos e usuários
@@ -72,4 +86,4 @@ docs/            diagrama de classes, plano de testes e apresentação
 
 - **José Henrique Almeida da Silva:** modelagem (diagrama de classes UML e decisões de modelagem)
 - **Gabriella Maurea Bento:** desenvolvimento
-- **Valentina:** desenvolvimento
+- **Valentina Kricinski Kuelkamp:** desenvolvimento
