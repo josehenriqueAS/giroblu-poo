@@ -61,7 +61,11 @@ O diagrama de classes está em [`docs/diagrama-classes.pdf`](docs/diagrama-class
 
 São 49 casos de teste com JUnit, em 16 classes, cobrindo a camada de modelo. O plano completo está em [`docs/PLANO_DE_TESTES.md`](docs/PLANO_DE_TESTES.md).
 
-## Como executar
+## Baixar e rodar
+
+Baixe o **[GiroBlu-v1.0.zip](https://github.com/josehenriqueAS/giroblu-poo/releases/latest)**, descompacte e dê dois cliques em `GiroBlu.jar`. É preciso ter o Java 17 ou mais novo instalado. O pacote já vem com dados de exemplo (estações, veículos, usuários e viagens) para testar as consultas.
+
+## Como executar a partir do código
 
 Requer JDK 17 ou superior. Dentro da pasta `GiroBlu`:
 
